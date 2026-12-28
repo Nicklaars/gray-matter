@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gray Matter</title>
+<meta name="description" content="A first-person portal puzzle game that runs in your browser. 25 test chambers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2323272b'/%3E%3Cellipse cx='11' cy='16' rx='5' ry='9' fill='none' stroke='%232f8fff' stroke-width='3'/%3E%3Cellipse cx='21' cy='16' rx='5' ry='9' fill='none' stroke='%23ff8a1f' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="view" aria-label="Game view"></canvas>
+<div id="hud" hidden>
+  <svg id="cross" viewBox="-30 -30 60 60" aria-hidden="true">
+    <path id="crossA" d="M-6 -17 A 13 18 0 0 0 -6 17"/><path id="crossB" d="M6 -17 A 13 18 0 0 1 6 17"/><circle r="1.4"/>
+  </svg>
+  <div id="prompt"></div>
+  <div id="sub" role="status"></div>
+  <div id="toast" role="status"></div>
+</div>
+<div id="fps" hidden></div>
+<div id="load" hidden><div class="in"><div id="loadStat"></div><div id="loadNum"></div><div id="loadName"></div><div class="bar"><i id="loadBar"></i></div></div></div>
+<div id="ui"></div>
+<noscript>Gray Matter needs JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
