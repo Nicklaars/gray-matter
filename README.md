@@ -6,7 +6,9 @@ A first-person portal puzzle game that runs in your browser. Two portals, one br
 
 ## Play
 
-- Download `gray-matter.html` from the [latest release](../../releases/latest) and double-click it.
+**[Play in your browser](https://nicklaars.github.io/gray-matter/)**
+
+- Or download `gray-matter.html` from the [latest release](../../releases/latest) and double-click it.
 - Or run it from source with Node: `node tools/serve.mjs`, then open http://localhost:8123.
 
 You need a keyboard, a mouse and a browser with WebGL 2 (current Chrome, Edge or Firefox).
